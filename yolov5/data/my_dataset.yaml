@@ -1,0 +1,9 @@
+# 训练集和验证集的图像路径（可以是相对路径或绝对路径）
+train: /home/xhz/yolov5-master/tag_Pictures/images/train       # 替换为自己的训练集图像文件夹路径
+val:  /home/xhz/yolov5-master/tag_Pictures/images/val                 # 替换为自己的验证集图像文件夹路径
+
+# 类别数量
+nc: 3 
+
+# 类别名称列表（与类别ID对应，顺序必须一致）
+names: ['healthy_tag', 'severe_tag','light_tag']  # 替换为自己的类别名称

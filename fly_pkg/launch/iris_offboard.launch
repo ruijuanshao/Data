@@ -1,0 +1,9 @@
+<launch>
+  <!-- 启动四旋翼节点 iris_offboard_node -->
+  <node name="iris_offboard_node" 
+        pkg="fly_pkg" 
+        type="iris_offboard_node" 
+        output="screen">
+  </node>
+</launch>
+    

@@ -1,0 +1,4 @@
+<launch>
+  <!-- 启动飞控节点 vtol_offboard_node -->
+  <node name="vtol_offboard_node" pkg="fly_pkg" type="vtol_offboard_node" output="screen"/>
+</launch>
